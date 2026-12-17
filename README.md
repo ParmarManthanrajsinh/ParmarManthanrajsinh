@@ -16,7 +16,7 @@ I am a computer science student passionate about game development and software e
 |---|---|---|
 | [Horror Forest – Gaze of the Forgotten](https://parmarmanthanrajsinh.itch.io/horror-forest-gaze-of-the-forgotten) | First-person psychological horror game featuring monster AI, exploration, and survival mechanics. | Unreal Engine 5, C++ |
 | [RayWaves Game Engine](https://github.com/ParmarManthanrajsinh/RayWaves-GameEngine) | Lightweight, code-first game engine with an editor, built for developers who prefer writing code and seeing changes without restarting their game. | C++, raylib, ImGui |
-| [HexGate](https://github.com/ParmarManthanrajsinh/HexGate) | Hexagonal logic-circuit puzzle game built for the raylib 6.x Game Jam. | C++, raylib |
+| [HexGate](https://parmarmanthanrajsinh.itch.io/hex-gate) | Hexagonal logic-circuit puzzle game built for the raylib 6.x Game Jam. | C++, raylib |
 | [VideoWallpaper](https://github.com/ParmarManthanrajsinh/VideoWallpaper) | Super lightweight live video wallpaper application for Windows. | C++ |
 | [Pookie Fighters](https://github.com/ParmarManthanrajsinh/Godot_4_game_Pookie_Fighters) | Two-player fighting game built with Godot. | Godot 4, GDScript |
 | [AudioSplitter](https://github.com/ParmarManthanrajsinh/AudioSplitter) | Minimal C++ application that routes a single audio stream to two output devices simultaneously. | C++ |
