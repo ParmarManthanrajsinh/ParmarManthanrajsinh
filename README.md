@@ -18,7 +18,7 @@ I am a computer science student passionate about game development and software e
 | [RayWaves Game Engine](https://github.com/ParmarManthanrajsinh/RayWaves-GameEngine) | Lightweight, code-first game engine with an editor, built for developers who prefer writing code and seeing changes without restarting their game. | C++, raylib, ImGui |
 | [HexGate](https://parmarmanthanrajsinh.itch.io/hex-gate) | Hexagonal logic-circuit puzzle game built for the raylib 6.x Game Jam. | C++, raylib |
 | [VideoWallpaper](https://github.com/ParmarManthanrajsinh/VideoWallpaper) | Super lightweight live video wallpaper application for Windows. | C++ |
-| [Pookie Fighters](https://github.com/ParmarManthanrajsinh/Godot_4_game_Pookie_Fighters) | Two-player fighting game built with Godot. | Godot 4, GDScript |
+| [Pookie Fighters](https://parmarmanthanrajsinh.itch.io/pookie-fighters) | Two-player fighting game built with Godot. | Godot 4, GDScript |
 | [AudioSplitter](https://github.com/ParmarManthanrajsinh/AudioSplitter) | Minimal C++ application that routes a single audio stream to two output devices simultaneously. | C++ |
 | [kimodo.cpp](https://github.com/ParmarManthanrajsinh/kimodo.cpp) | Created an App GUI layer to use kimodo locally in c++ with export to unreal/blender. | C++, GGML |
 
